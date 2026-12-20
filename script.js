@@ -255,7 +255,7 @@
   const I18N = {
     vi: {
       skipToContent: "Bỏ qua đến nội dung chính",
-      brandTag: "Âm Dương • UTC+7",
+      brandTag: "Âm lịch",
       navDemo: "Hôm nay",
       navFeatures: "Tính năng",
       navScreenshots: "Hình ảnh",
@@ -331,7 +331,7 @@
     },
     en: {
       skipToContent: "Skip to main content",
-      brandTag: "Lunar & Solar • UTC+7",
+      brandTag: "Lunar Calendar",
       navDemo: "Today",
       navFeatures: "Features",
       navScreenshots: "Screenshots",
