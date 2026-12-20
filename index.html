@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lịch Việt — Lịch Âm Dương, Can Chi, Ngày Lễ &amp; Nhắc Nhở</title>
+  <meta
+    name="description"
+    content="Lịch Việt giúp bạn tra cứu lịch Âm Dương Việt Nam, Can Chi, Tiết khí, Giờ Hoàng Đạo, ngày lễ truyền thống, nhắc nhở Âm lịch thông minh và đồng bộ Google Calendar."
+  />
+  <meta name="theme-color" content="#364775" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lịch Việt — Lịch Âm Dương Việt Nam" />
+  <meta
+    property="og:description"
+    content="Tra cứu Âm Dương, Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, ngày lễ Việt Nam và đồng bộ Google Calendar trong giao diện Material 3 Expressive."
+  />
+  <meta property="og:image" content="screenshots/p1.png" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Bỏ qua đến nội dung chính</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Lịch Việt">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="4" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+            <circle cx="12" cy="16" r="2.2" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Lịch Việt</strong>
+          <small data-i18n="brandTag">Âm Dương • UTC+7</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#widget" data-i18n="navDemo">Hôm nay</a>
+        <a href="#features" data-i18n="navFeatures">Tính năng</a>
+        <a href="#screenshots" data-i18n="navScreenshots">Hình ảnh</a>
+        <a href="changelog.html" data-i18n="navChangelog">Thay đổi</a>
+        <a href="#support" data-i18n="navSupport">Ủng hộ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-pill"
+          id="lang-toggle"
+          aria-label="Chuyển đổi ngôn ngữ"
+          title="VI / EN"
+        >
+          <span id="lang-label">VI</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-pill"
+          id="theme-toggle"
+          aria-label="Chuyển đổi giao diện Sáng / Tối / Hệ thống"
+          title="Chủ đề"
+        >
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <a
+          class="btn btn-primary btn-sm hide-mobile"
+          href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="navDownload"
+        >
+          Tải ứng dụng
+        </a>
+
+        <button
+          type="button"
+          class="icon-pill menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Mở menu"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#widget" data-i18n="navDemo">Hôm nay</a>
+      <a href="#features" data-i18n="navFeatures">Tính năng</a>
+      <a href="#screenshots" data-i18n="navScreenshots">Hình ảnh</a>
+      <a href="changelog.html" data-i18n="navChangelog">Thay đổi</a>
+      <a href="#support" data-i18n="navSupport">Ủng hộ</a>
+      <a
+        class="btn btn-primary"
+        href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="ctaPlayStore"
+      >
+        Tải trên Google Play
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span data-i18n="heroBadge">Material 3 Expressive • Android 7.0+</span>
+          </div>
+          <h1 data-i18n="heroTitle">
+            Lịch Âm Dương Việt Nam<br />
+            <span class="text-accent">rõ ràng, hiện đại</span> mỗi ngày
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Tra cứu nhanh ngày Âm Dương theo múi giờ Việt Nam (UTC+7), theo dõi Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, quản lý ngày lễ truyền thống và đồng bộ Google Calendar hai chiều.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              class="btn btn-primary btn-lg"
+              href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 01-.497-1.454V3.268c0-.564.185-1.08.496-1.454zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 010 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+              </svg>
+              <span data-i18n="ctaPlayStore">Tải trên Google Play</span>
+            </a>
+
+            <a class="btn btn-tonal btn-lg" href="#widget" data-i18n="ctaTryWidget">
+              Xem lịch hôm nay
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span data-i18n="metaFree">Miễn phí trên Google Play</span>
+            <span class="sep" aria-hidden="true">•</span>
+            <span data-i18n="metaLang">Hỗ trợ Tiếng Việt &amp; English</span>
+            <span class="sep" aria-hidden="true">•</span>
+            <span data-i18n="metaAdaptive">Tối ưu điện thoại gập &amp; máy tính bảng</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-frame">
+            <img
+              src="screenshots/p1.png"
+              alt="Giao diện Lịch Việt với lịch tháng Âm Dương, pha trăng và Giờ Hoàng Đạo"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Today Widget -->
+    <section class="section" id="widget">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="widgetKicker">Trải nghiệm nhanh</span>
+          <h2 data-i18n="widgetTitle">Tra cứu Âm Dương &amp; Giờ Hoàng Đạo</h2>
+          <p data-i18n="widgetSub">
+            Tính toán trực tiếp ngay trên trình duyệt theo múi giờ Việt Nam (UTC+7), sử dụng thuật toán Âm lịch Hồ Ngọc Đức.
+          </p>
+        </div>
+
+        <div class="lunar-playground">
+          <!-- Left: Compact Month Calendar -->
+          <div class="card calendar-card">
+            <div class="cal-header">
+              <div>
+                <h3 id="cal-month-title">Tháng 12 2026</h3>
+                <p class="cal-lunar-sub" id="cal-lunar-sub">Tháng 11 • Năm Bính Ngọ</p>
+              </div>
+              <div class="cal-controls">
+                <button type="button" class="icon-btn" id="cal-prev-month" aria-label="Tháng trước">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6" />
+                  </svg>
+                </button>
+                <button type="button" class="btn-chip" id="cal-today-btn" data-i18n="todayBtn">Hôm nay</button>
+                <button type="button" class="icon-btn" id="cal-next-month" aria-label="Tháng sau">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="cal-weekdays" id="cal-weekdays" aria-hidden="true"></div>
+            <div class="cal-grid" id="cal-grid" role="grid" aria-label="Lịch tháng Âm Dương"></div>
+          </div>
+
+          <!-- Right: Selected Day Details -->
+          <div class="card detail-card" aria-live="polite">
+            <div class="detail-top">
+              <div>
+                <p class="detail-solar" id="detail-solar">Chủ Nhật, 20/12/2026</p>
+                <h3 class="detail-lunar" id="detail-lunar">Ngày 12 tháng 11</h3>
+              </div>
+              <span class="badge-tonal" id="detail-day-badge">Ngày Bình Thường</span>
+            </div>
+
+            <div class="moon-box">
+              <div class="moon-graphic" id="moon-graphic" aria-hidden="true"></div>
+              <div>
+                <strong id="moon-phase-name">Trăng khuyết đầu tháng</strong>
+                <p id="moon-phase-meta">Độ sáng 85% • Ngày 12 Âm lịch</p>
+              </div>
+            </div>
+
+            <div class="meta-pills">
+              <div class="meta-row">
+                <span data-i18n="labelDay">Ngày</span>
+                <strong id="canchi-day">Mậu Thìn</strong>
+              </div>
+              <div class="meta-row">
+                <span data-i18n="labelMonth">Tháng</span>
+                <strong id="canchi-month">Canh Tý</strong>
+              </div>
+              <div class="meta-row">
+                <span data-i18n="labelYear">Năm</span>
+                <strong id="canchi-year">Bính Ngọ</strong>
+              </div>
+              <div class="meta-row">
+                <span data-i18n="labelTerm">Tiết khí</span>
+                <strong id="solar-term">Đại Tuyết</strong>
+              </div>
+            </div>
+
+            <div class="auspicious-block">
+              <p class="auspicious-title" data-i18n="auspiciousTitle">Giờ Hoàng Đạo trong ngày</p>
+              <div class="hour-chips" id="auspicious-hours"></div>
+            </div>
+
+            <div class="date-jump">
+              <label for="solar-date-input" data-i18n="jumpLabel">Chọn nhanh ngày Dương lịch:</label>
+              <input type="date" id="solar-date-input" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="featuresKicker">Tính năng nổi bật</span>
+          <h2 data-i18n="featuresTitle">Mọi thông tin bạn cần trong một ứng dụng gọn nhẹ</h2>
+          <p data-i18n="featuresSub">
+            Thiết kế tối giản, tốc độ nhanh và giàu văn hóa Việt Nam.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat1Title">Lịch Âm Dương &amp; Can Chi chi tiết</h3>
+            <p data-i18n="feat1Desc">
+              Chuyển đổi nhanh Dương – Âm theo múi giờ Việt Nam (UTC+7). Xem Can Chi ngày/tháng/năm, Tiết khí, pha trăng trực quan và Giờ Hoàng Đạo.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat2Title">Ngày lễ &amp; văn hóa Việt Nam</h3>
+            <p data-i18n="feat2Desc">
+              Theo dõi hơn 40 ngày nghỉ lễ, lễ hội truyền thống, Mùng 1 và Ngày Rằm (Tết, Giỗ Tổ Hùng Vương, 30/04, 02/09, 24/11...) kèm minh họa riêng biệt.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat3Title">Tìm kiếm nhanh không cần dấu</h3>
+            <p data-i18n="feat3Desc">
+              Tìm theo ngày Dương hoặc Âm (ví dụ: 27/7, 15/8, 2/9), tên lễ, tiêu đề phụ hoặc mô tả mà không cần gõ dấu tiếng Việt.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 01-3.46 0" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat4Title">Nhắc nhở Âm lịch thông minh</h3>
+            <p data-i18n="feat4Desc">
+              Điểm tin buổi sáng, nhắc Mùng 1 &amp; Ngày Rằm, lặp lại hằng tháng/hằng năm cho Ngày Giỗ, sinh nhật Âm lịch và tự động cảnh báo trùng lịch.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10" />
+                <polyline points="1 20 1 14 7 14" />
+                <path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat5Title">Đồng bộ Google Calendar hai chiều</h3>
+            <p data-i18n="feat5Desc">
+              Xem, tạo mới, chỉnh sửa và xóa sự kiện trực tiếp trong ứng dụng, chọn lịch lưu mong muốn và đặt thời gian nhắc trước linh hoạt.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat6Title">Widget, lối tắt &amp; thiết kế thích ứng</h3>
+            <p data-i18n="feat6Desc">
+              Widget Lịch Tháng &amp; Hôm Nay, 4 lối tắt nhanh từ màn hình chính, Material You, Sáng/Tối/Hệ thống và bố cục hai cột cho điện thoại gập.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="galleryKicker">Hình ảnh ứng dụng</span>
+          <h2 data-i18n="galleryTitle">Giao diện rõ ràng trên mọi kích thước màn hình</h2>
+          <p data-i18n="gallerySub">Chạm vào ảnh bất kỳ để xem phóng to.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Chọn nhóm ảnh chụp màn hình">
+          <button
+            type="button"
+            class="tab-btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-gallery-tab="phone"
+            data-i18n="tabPhone"
+          >
+            Điện thoại (4)
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            data-gallery-tab="fold"
+            data-i18n="tabFold"
+          >
+            Màn hình gập &amp; mở rộng (6)
+          </button>
+        </div>
+
+        <div class="gallery-track" id="gallery-phone" role="tabpanel">
+          <button type="button" class="shot-card" data-src="screenshots/p1.png" data-caption="Lịch Âm Dương, Can Chi, pha trăng & Giờ Hoàng Đạo">
+            <img src="screenshots/p1.png" alt="Lịch Âm Dương hàng ngày" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/p2.png" data-caption="Ngày lễ & lễ hội truyền thống Việt Nam">
+            <img src="screenshots/p2.png" alt="Danh sách ngày lễ Việt Nam" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/p3.png" data-caption="Nhắc nhở thông minh theo Âm lịch">
+            <img src="screenshots/p3.png" alt="Nhắc nhở Âm lịch thông minh" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/p4.png" data-caption="Widget Lịch Tháng và Hôm Nay ngay trên màn hình chính">
+            <img src="screenshots/p4.png" alt="Widget màn hình chính" loading="lazy" />
+          </button>
+        </div>
+
+        <div class="gallery-track" id="gallery-fold" role="tabpanel" hidden>
+          <button type="button" class="shot-card" data-src="screenshots/f1.png" data-caption="Bố cục lịch tháng trực quan">
+            <img src="screenshots/f1.png" alt="Giao diện lịch tháng mở rộng" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/f2.png" data-caption="Tra cứu ngày lễ & văn hóa">
+            <img src="screenshots/f2.png" alt="Giao diện ngày lễ mở rộng" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/f3.png" data-caption="Quản lý nhắc nhở & sự kiện">
+            <img src="screenshots/f3.png" alt="Giao diện nhắc nhở mở rộng" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/f4.png" data-caption="Xem chi tiết trên màn hình lớn">
+            <img src="screenshots/f4.png" alt="Giao diện chi tiết mở rộng" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/f5.png" data-caption="Cài đặt ngôn ngữ & giao diện">
+            <img src="screenshots/f5.png" alt="Giao diện cài đặt mở rộng" loading="lazy" />
+          </button>
+          <button type="button" class="shot-card" data-src="screenshots/f6.png" data-caption="Trải nghiệm thích ứng Material 3">
+            <img src="screenshots/f6.png" alt="Giao diện thích ứng Material 3" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section class="section section-alt" id="changelog">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="changelogKicker">Lịch sử thay đổi</span>
+          <h2 data-i18n="changelogTitle">Cập nhật mới nhất</h2>
+          <p data-i18n="changelogSub">
+            Cảm ơn bạn đã chọn Lịch Việt! Hãy bật tự động cập nhật trên Google Play để nhận tính năng mới và các bản vá.
+          </p>
+        </div>
+
+        <div class="card changelog-card">
+          <div class="version-row">
+            <span class="version-badge">v1.0</span>
+            <span class="version-meta" data-i18n="v1Meta">Android 7.0 (Nougat) trở lên</span>
+          </div>
+          <ul class="changelog-list">
+            <li data-i18n="v1Item1">Phát hành chính thức trên cửa hàng Google Play.</li>
+            <li data-i18n="v1Item2">Lịch Âm Dương UTC+7, Can Chi, Tiết khí, pha trăng &amp; Giờ Hoàng Đạo.</li>
+            <li data-i18n="v1Item3">Quản lý ngày lễ Việt Nam, nhắc nhở Âm lịch &amp; đồng bộ Google Calendar.</li>
+            <li data-i18n="v1Item4">Hỗ trợ Widget, 4 lối tắt nhanh, Tiếng Việt / English và Sáng / Tối / Hệ thống.</li>
+          </ul>
+          <a class="text-link" href="changelog.html" data-i18n="viewRawChangelog">Xem đầy đủ lịch sử thay đổi →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="supportKicker">Hỗ trợ &amp; Ủng hộ</span>
+          <h2 data-i18n="supportTitle">Đồng hành cùng Lịch Việt</h2>
+          <p data-i18n="supportSub">
+            Mọi lượt tải, đánh giá và lời góp ý đều giúp ứng dụng ngày càng hoàn thiện hơn.
+          </p>
+        </div>
+
+        <div class="support-grid">
+          <article class="card support-card">
+            <h3 data-i18n="sup1Title">Tải &amp; chia sẻ ứng dụng</h3>
+            <p data-i18n="sup1Desc">Cài đặt từ Google Play và giới thiệu Lịch Việt đến bạn bè, người thân.</p>
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="sup1Btn"
+            >
+              Mở Google Play
+            </a>
+          </article>
+
+          <article class="card support-card">
+            <h3 data-i18n="sup2Title">Mời tôi một ly cà phê</h3>
+            <p data-i18n="sup2Desc">Nếu bạn yêu thích Lịch Việt và muốn ủng hộ tác giả phát triển thêm tính năng mới.</p>
+            <a
+              class="btn btn-tonal"
+              href="https://paypal.me/clearall2?country.x=VN&locale.x=en_US"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="sup2Btn"
+            >
+              Ủng hộ qua PayPal
+            </a>
+          </article>
+
+          <article class="card support-card">
+            <h3 data-i18n="sup3Title">Góp ý &amp; liên hệ</h3>
+            <p data-i18n="sup3Desc">Gửi báo lỗi, đề xuất tính năng hoặc câu hỏi trực tiếp qua email.</p>
+            <a class="btn btn-outline" href="mailto:lkonle@proton.me">lkonle@proton.me</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Lịch Việt</strong>
+        <p>© 2026 LKONLE</p>
+      </div>
+      <div class="footer-links">
+        <a
+          href="https://clearall2.github.io/SmartSleepApp/privacy.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footerPrivacy"
+        >
+          Chính sách bảo mật
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Đóng">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Ảnh trước">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6" />
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Ảnh tiếp theo">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

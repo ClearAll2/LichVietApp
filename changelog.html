@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lịch sử thay đổi — Lịch Việt</title>
+  <meta
+    name="description"
+    content="Theo dõi toàn bộ lịch sử cập nhật và các thay đổi mới nhất của ứng dụng Lịch Việt."
+  />
+  <meta name="theme-color" content="#364775" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Bỏ qua đến nội dung chính</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Lịch Việt">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="4" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+            <circle cx="12" cy="16" r="2.2" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Lịch Việt</strong>
+          <small data-i18n="brandTag">Âm Dương • UTC+7</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html#widget" data-i18n="navDemo">Hôm nay</a>
+        <a href="index.html#features" data-i18n="navFeatures">Tính năng</a>
+        <a href="index.html#screenshots" data-i18n="navScreenshots">Hình ảnh</a>
+        <a href="changelog.html" class="is-active" aria-current="page" data-i18n="navChangelog">Thay đổi</a>
+        <a href="index.html#support" data-i18n="navSupport">Ủng hộ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-pill"
+          id="lang-toggle"
+          aria-label="Chuyển đổi ngôn ngữ"
+          title="VI / EN"
+        >
+          <span id="lang-label">VI</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-pill"
+          id="theme-toggle"
+          aria-label="Chuyển đổi giao diện Sáng / Tối / Hệ thống"
+          title="Chủ đề"
+        >
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <a
+          class="btn btn-primary btn-sm hide-mobile"
+          href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="navDownload"
+        >
+          Tải ứng dụng
+        </a>
+
+        <button
+          type="button"
+          class="icon-pill menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Mở menu"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="index.html#widget" data-i18n="navDemo">Hôm nay</a>
+      <a href="index.html#features" data-i18n="navFeatures">Tính năng</a>
+      <a href="index.html#screenshots" data-i18n="navScreenshots">Hình ảnh</a>
+      <a href="changelog.html" data-i18n="navChangelog">Thay đổi</a>
+      <a href="index.html#support" data-i18n="navSupport">Ủng hộ</a>
+      <a
+        class="btn btn-primary"
+        href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="ctaPlayStore"
+      >
+        Tải trên Google Play
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="changelog-page">
+    <section class="section">
+      <div class="container narrow">
+        <a href="index.html" class="back-link" data-i18n="backHome">← Quay lại trang chủ</a>
+
+        <div class="changelog-hero">
+          <span class="section-kicker" data-i18n="changelogKicker">Lịch sử thay đổi</span>
+          <h1 id="cl-title">Lịch sử thay đổi</h1>
+          <p id="cl-intro" class="changelog-intro"></p>
+        </div>
+
+        <div id="cl-status" class="card cl-status" role="status" aria-live="polite" data-i18n="loading">
+          Đang tải dữ liệu từ changelog.md…
+        </div>
+
+        <div id="cl-releases" class="cl-releases" hidden></div>
+
+        <div class="cl-raw-row">
+          <a class="text-link" href="changelog.md" target="_blank" rel="noopener noreferrer" data-i18n="viewRaw">
+            Mở tệp gốc changelog.md →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Lịch Việt</strong>
+        <p>© 2026 LKONLE</p>
+      </div>
+      <div class="footer-links">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.clearall2.vietcalendar"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google Play
+        </a>
+        <a
+          href="https://github.com/ClearAll2/LichVietApp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <a href="LICENSE" data-i18n="footerLicense">Giấy phép</a>
+        <a
+          href="https://clearall2.github.io/SmartSleepApp/privacy.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="footerPrivacy"
+        >
+          Chính sách bảo mật
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="changelog.js"></script>
+</body>
+</html>
