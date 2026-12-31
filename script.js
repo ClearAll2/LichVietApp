@@ -264,7 +264,7 @@
       navDownload: "Tải ứng dụng",
       heroBadge: "Material 3 Expressive • Android 7.0+",
       heroTitle: 'Lịch Âm Dương Việt Nam<br /><span class="text-accent">rõ ràng, hiện đại</span> mỗi ngày',
-      heroLead: "Tra cứu nhanh ngày Âm Dương theo múi giờ Việt Nam (UTC+7), theo dõi Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, quản lý ngày lễ truyền thống và đồng bộ Google Calendar hai chiều.",
+      heroLead: "Tra cứu nhanh ngày Âm Dương theo múi giờ Việt Nam (UTC+7), theo dõi Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, quản lý ngày lễ truyền thống và đồng bộ Calendar hai chiều.",
       ctaPlayStore: "Tải trên Google Play",
       ctaTryWidget: "Xem lịch hôm nay",
       metaFree: "Miễn phí trên Google Play",
@@ -291,7 +291,7 @@
       feat3Desc: "Tìm theo ngày Dương hoặc Âm (ví dụ: 27/7, 15/8, 2/9), tên lễ, tiêu đề phụ hoặc mô tả mà không cần gõ dấu tiếng Việt.",
       feat4Title: "Nhắc nhở Âm lịch thông minh",
       feat4Desc: "Điểm tin buổi sáng, nhắc Mùng 1 & Ngày Rằm, lặp lại hằng tháng/hằng năm cho Ngày Giỗ, sinh nhật Âm lịch và tự động cảnh báo trùng lịch.",
-      feat5Title: "Đồng bộ Google Calendar hai chiều",
+      feat5Title: "Đồng bộ Calendar hai chiều",
       feat5Desc: "Xem, tạo mới, chỉnh sửa và xóa sự kiện trực tiếp trong ứng dụng, chọn lịch lưu mong muốn và đặt thời gian nhắc trước linh hoạt.",
       feat6Title: "Widget, lối tắt & thiết kế thích ứng",
       feat6Desc: "Widget Lịch Tháng & Hôm Nay, 4 lối tắt nhanh từ màn hình chính, Material You, Sáng/Tối/Hệ thống và bố cục hai cột cho điện thoại gập.",
@@ -303,11 +303,10 @@
       changelogKicker: "Lịch sử thay đổi",
       changelogTitle: "Cập nhật mới nhất",
       changelogSub: "Cảm ơn bạn đã chọn Lịch Việt! Hãy bật tự động cập nhật trên Google Play để nhận tính năng mới và các bản vá.",
-      v1Meta: "Android 7.0 (Nougat) trở lên",
-      v1Item1: "Phát hành chính thức trên cửa hàng Google Play.",
-      v1Item2: "Lịch Âm Dương UTC+7, Can Chi, Tiết khí, pha trăng & Giờ Hoàng Đạo.",
-      v1Item3: "Quản lý ngày lễ Việt Nam, nhắc nhở Âm lịch & đồng bộ Google Calendar.",
-      v1Item4: "Hỗ trợ Widget, 4 lối tắt nhanh, Tiếng Việt / English và Sáng / Tối / Hệ thống.",
+      latestBadge: "Mới nhất",
+      changelogLoading: "Đang tải bản cập nhật mới nhất…",
+      changelogError: "Không thể tải trực tiếp changelog.md. Hãy xem đầy đủ lịch sử thay đổi bên dưới.",
+      changelogEmpty: "Chưa có mục thay đổi nào trong changelog.md.",
       viewRawChangelog: "Xem đầy đủ lịch sử thay đổi →",
       supportKicker: "Hỗ trợ & Ủng hộ",
       supportTitle: "Đồng hành cùng Lịch Việt",
@@ -340,7 +339,7 @@
       navDownload: "Get App",
       heroBadge: "Material 3 Expressive • Android 7.0+",
       heroTitle: 'Vietnamese Lunar Calendar<br /><span class="text-accent">clear &amp; modern</span> every day',
-      heroLead: "Convert Solar and Lunar dates in Vietnam time (UTC+7), check Can Chi, solar terms, moon phase, auspicious hours, traditional holidays, and sync two-way with Google Calendar.",
+      heroLead: "Convert Solar and Lunar dates in Vietnam time (UTC+7), check Can Chi, solar terms, moon phase, auspicious hours, traditional holidays, and sync two-way with Calendar.",
       ctaPlayStore: "Get it on Google Play",
       ctaTryWidget: "Try Today widget",
       metaFree: "Free on Google Play",
@@ -367,7 +366,7 @@
       feat3Desc: "Search by Solar or Lunar date (e.g. 27/7, 15/8, 2/9), holiday name, or description without typing Vietnamese diacritics.",
       feat4Title: "Smart Lunar Reminders",
       feat4Desc: "Morning briefings, 1st/15th day alerts, monthly/yearly recurring reminders for death anniversaries or lunar birthdays, with conflict warnings.",
-      feat5Title: "Two-way Google Calendar Sync",
+      feat5Title: "Two-way Calendar Sync",
       feat5Desc: "View, create, edit, and delete events right inside the app, choose your target calendar, and customize reminder times.",
       feat6Title: "Widgets, Shortcuts & Adaptive UI",
       feat6Desc: "Month & Today home screen widgets, 4 quick app shortcuts, Material You, Light/Dark/System themes, and dual-pane foldable layout.",
@@ -379,11 +378,10 @@
       changelogKicker: "Changelog",
       changelogTitle: "Latest release",
       changelogSub: "Thank you for choosing Lịch Việt! Enable auto-updates on Google Play for the newest features and fixes.",
-      v1Meta: "Android 7.0 (Nougat) and up",
-      v1Item1: "Initial public release on Google Play Store.",
-      v1Item2: "UTC+7 Lunar & Solar calendar, Can Chi, Solar Terms, moon phase & auspicious hours.",
-      v1Item3: "Vietnamese holidays, smart lunar reminders & two-way Google Calendar sync.",
-      v1Item4: "Home screen widgets, 4 shortcuts, VI/EN toggle, and Light/Dark/System themes.",
+      latestBadge: "Latest",
+      changelogLoading: "Loading latest release…",
+      changelogError: "Could not load changelog.md directly. View the full changelog below.",
+      changelogEmpty: "No release entries found in changelog.md.",
       viewRawChangelog: "View full changelog →",
       supportKicker: "Support",
       supportTitle: "Support Lịch Việt",
@@ -425,7 +423,9 @@
     viewMonth: today.m,
     selYear: today.y,
     selMonth: today.m,
-    selDay: today.d
+    selDay: today.d,
+    latestRelease: undefined,
+    changelogError: false
   };
 
   // =========================================================================
@@ -471,6 +471,7 @@
     if (label) label.textContent = lang.toUpperCase();
     renderCalendar();
     renderDetails();
+    renderLatestChangelog();
   }
 
   document.getElementById("lang-toggle")?.addEventListener("click", () => {
@@ -624,6 +625,7 @@
     state.selDay = today.d;
     renderCalendar();
     renderDetails();
+    renderLatestChangelog();
   });
 
   document.getElementById("solar-date-input")?.addEventListener("change", (e) => {
@@ -635,6 +637,7 @@
     state.selDay = d;
     renderCalendar();
     renderDetails();
+    renderLatestChangelog();
   });
 
   // =========================================================================
@@ -733,8 +736,134 @@
   });
 
   // =========================================================================
-  // 9. Init
+  // 9. Latest Changelog Loader (from changelog.md)
+  // =========================================================================
+  function escapeHtml(str) {
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatInlineMarkdown(text) {
+    let html = escapeHtml(text);
+    html = html.replace(/`([^`]+)`/g, "<code>$1</code>");
+    html = html.replace(
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+|[^)\s]+)\)/g,
+      '<a class="text-link" href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+    );
+    html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
+    return html;
+  }
+
+  function parseLatestRelease(md) {
+    const lines = md.replace(/\r\n/g, "\n").split("\n");
+    let current = null;
+
+    for (const rawLine of lines) {
+      const line = rawLine.trim();
+      if (!line) continue;
+
+      if (line.startsWith("## ")) {
+        if (current) break;
+        current = { version: line.slice(3).trim(), blocks: [] };
+        continue;
+      }
+
+      if (!current) continue;
+
+      if (/^[-*+]\s+/.test(line)) {
+        const itemText = line.replace(/^[-*+]\s+/, "").trim();
+        const lastBlock = current.blocks[current.blocks.length - 1];
+        if (lastBlock && lastBlock.type === "list") {
+          lastBlock.items.push(itemText);
+        } else {
+          current.blocks.push({ type: "list", items: [itemText] });
+        }
+      } else if (line.startsWith("### ")) {
+        current.blocks.push({ type: "subheading", text: line.slice(4).trim() });
+      } else {
+        current.blocks.push({ type: "paragraph", text: line });
+      }
+    }
+
+    return current;
+  }
+
+  function renderLatestChangelog() {
+    const headerEl = document.getElementById("latest-changelog-header");
+    const versionEl = document.getElementById("latest-version-badge");
+    const statusEl = document.getElementById("latest-changelog-status");
+    const bodyEl = document.getElementById("latest-changelog-body");
+    if (!headerEl || !versionEl || !statusEl || !bodyEl) return;
+
+    const t = I18N[state.lang];
+
+    if (state.changelogError) {
+      headerEl.hidden = true;
+      bodyEl.hidden = true;
+      statusEl.hidden = false;
+      statusEl.textContent = t.changelogError;
+      return;
+    }
+
+    if (state.latestRelease === undefined) {
+      headerEl.hidden = true;
+      bodyEl.hidden = true;
+      statusEl.hidden = false;
+      statusEl.textContent = t.changelogLoading;
+      return;
+    }
+
+    if (!state.latestRelease) {
+      headerEl.hidden = true;
+      bodyEl.hidden = true;
+      statusEl.hidden = false;
+      statusEl.textContent = t.changelogEmpty;
+      return;
+    }
+
+    const rel = state.latestRelease;
+    versionEl.textContent = rel.version;
+    bodyEl.innerHTML = rel.blocks
+      .map((block) => {
+        if (block.type === "list") {
+          return `<ul class="changelog-list">${block.items
+            .map((item) => `<li>${formatInlineMarkdown(item)}</li>`)
+            .join("")}</ul>`;
+        }
+        if (block.type === "subheading") {
+          return `<h3 class="cl-subheading">${formatInlineMarkdown(block.text)}</h3>`;
+        }
+        return `<p class="cl-paragraph">${formatInlineMarkdown(block.text)}</p>`;
+      })
+      .join("");
+
+    statusEl.hidden = true;
+    headerEl.hidden = false;
+    bodyEl.hidden = false;
+  }
+
+  async function loadLatestChangelog() {
+    try {
+      const res = await fetch("changelog.md", { cache: "no-cache" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const md = await res.text();
+      state.latestRelease = parseLatestRelease(md);
+      state.changelogError = false;
+    } catch {
+      state.changelogError = true;
+    }
+    renderLatestChangelog();
+  }
+
+  // =========================================================================
+  // 10. Init
   // =========================================================================
   applyTheme(state.theme);
   applyLang(state.lang);
+  loadLatestChangelog();
 })();

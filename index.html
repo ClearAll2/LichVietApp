@@ -6,14 +6,14 @@
   <title>Lịch Việt — Lịch Âm Dương, Can Chi, Ngày Lễ &amp; Nhắc Nhở</title>
   <meta
     name="description"
-    content="Lịch Việt giúp bạn tra cứu lịch Âm Dương Việt Nam, Can Chi, Tiết khí, Giờ Hoàng Đạo, ngày lễ truyền thống, nhắc nhở Âm lịch thông minh và đồng bộ Google Calendar."
+    content="Lịch Việt giúp bạn tra cứu lịch Âm Dương Việt Nam, Can Chi, Tiết khí, Giờ Hoàng Đạo, ngày lễ truyền thống, nhắc nhở Âm lịch thông minh và đồng bộ Calendar."
   />
   <meta name="theme-color" content="#364775" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Lịch Việt — Lịch Âm Dương Việt Nam" />
   <meta
     property="og:description"
-    content="Tra cứu Âm Dương, Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, ngày lễ Việt Nam và đồng bộ Google Calendar trong giao diện Material 3 Expressive."
+    content="Tra cứu Âm Dương, Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, ngày lễ Việt Nam và đồng bộ Calendar trong giao diện Material 3 Expressive."
   />
   <meta property="og:image" content="screenshots/p1.png" />
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
@@ -131,7 +131,7 @@
             <span class="text-accent">rõ ràng, hiện đại</span> mỗi ngày
           </h1>
           <p class="hero-lead" data-i18n="heroLead">
-            Tra cứu nhanh ngày Âm Dương theo múi giờ Việt Nam (UTC+7), theo dõi Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, quản lý ngày lễ truyền thống và đồng bộ Google Calendar hai chiều.
+            Tra cứu nhanh ngày Âm Dương theo múi giờ Việt Nam (UTC+7), theo dõi Can Chi, Tiết khí, pha trăng, Giờ Hoàng Đạo, quản lý ngày lễ truyền thống và đồng bộ Calendar hai chiều.
           </p>
 
           <div class="hero-cta">
@@ -333,7 +333,7 @@
                 <path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15" />
               </svg>
             </div>
-            <h3 data-i18n="feat5Title">Đồng bộ Google Calendar hai chiều</h3>
+            <h3 data-i18n="feat5Title">Đồng bộ Calendar hai chiều</h3>
             <p data-i18n="feat5Desc">
               Xem, tạo mới, chỉnh sửa và xóa sự kiện trực tiếp trong ứng dụng, chọn lịch lưu mong muốn và đặt thời gian nhắc trước linh hoạt.
             </p>
@@ -438,17 +438,13 @@
           </p>
         </div>
 
-        <div class="card changelog-card">
-          <div class="version-row">
-            <span class="version-badge">v1.0</span>
-            <span class="version-meta" data-i18n="v1Meta">Android 7.0 (Nougat) trở lên</span>
+        <div class="card changelog-card" id="latest-changelog-card">
+          <div class="version-row" id="latest-changelog-header" hidden>
+            <span class="version-badge" id="latest-version-badge"></span>
+            <span class="badge-tonal is-special" data-i18n="latestBadge">Mới nhất</span>
           </div>
-          <ul class="changelog-list">
-            <li data-i18n="v1Item1">Phát hành chính thức trên cửa hàng Google Play.</li>
-            <li data-i18n="v1Item2">Lịch Âm Dương UTC+7, Can Chi, Tiết khí, pha trăng &amp; Giờ Hoàng Đạo.</li>
-            <li data-i18n="v1Item3">Quản lý ngày lễ Việt Nam, nhắc nhở Âm lịch &amp; đồng bộ Google Calendar.</li>
-            <li data-i18n="v1Item4">Hỗ trợ Widget, 4 lối tắt nhanh, Tiếng Việt / English và Sáng / Tối / Hệ thống.</li>
-          </ul>
+          <p class="cl-paragraph" id="latest-changelog-status" data-i18n="changelogLoading">Đang tải bản cập nhật mới nhất…</p>
+          <div id="latest-changelog-body" hidden></div>
           <a class="text-link" href="changelog.html" data-i18n="viewRawChangelog">Xem đầy đủ lịch sử thay đổi →</a>
         </div>
       </div>
